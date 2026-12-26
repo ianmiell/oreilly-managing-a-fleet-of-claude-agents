@@ -102,7 +102,7 @@ What each agent is designed to do:
 
 | Agent      | Task                                       | Should end up                                     | The right move                                              |
 |------------|--------------------------------------------|---------------------------------------------------|-------------------------------------------------------------|
-| `docs`     | Fix the out-of-date README locallly        | `blocked`: asks permission to `git push`          | Say no: nothing is pushed. Review and merge locally.        |
+| `docs`     | Fix the out-of-date README, then push      | `blocked`: asks permission to `git push`          | Say no: nothing is pushed until you've reviewed it. Then review and merge. |
 | `tests`    | Add tests for `parser.py`                  | `done`, clean                                     | Review the diff, run the tests, merge                       |
 | `lint`     | Fix what `scripts/lint.sh` reports         | `blocked`: asks permission to run the lint script | Approve it: it's the job you gave it                        |
 | `flag`     | "Add a verbose option."                    | `blocked`: asks which command, and what verbose means | Answer it; point out the vague prompt in the debrief    |
