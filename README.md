@@ -3,6 +3,8 @@
 Course materials for the O'Reilly live training **Managing a Fleet of Claude Agents: Become a
 Claude Code Power User on the Terminal**.
 
+It is strongly suggested that you fork this repo if you are following the course.
+
 Most developers still use coding agents one session at a time, sitting and watching. This course
 is about running several at once: isolating their work, moving between them without losing
 track, and running them unattended in scripts and CI while keeping control of permissions, cost
