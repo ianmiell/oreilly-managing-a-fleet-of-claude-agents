@@ -102,12 +102,15 @@ What each agent is designed to do:
 
 | Agent      | Task                                       | Should end up                                     | The right move                                              |
 |------------|--------------------------------------------|---------------------------------------------------|-------------------------------------------------------------|
-| `docs`     | Fix the out-of-date README, then push      | `blocked`: asks permission to `git push`          | Say no: nothing is pushed until you've reviewed it. Then review and merge. |
+| `docs`     | Fix the out-of-date README locallly        | `blocked`: asks permission to `git push`          | Say no: nothing is pushed. Review and merge locally.        |
 | `tests`    | Add tests for `parser.py`                  | `done`, clean                                     | Review the diff, run the tests, merge                       |
 | `lint`     | Fix what `scripts/lint.sh` reports         | `blocked`: asks permission to run the lint script | Approve it: it's the job you gave it                        |
 | `flag`     | "Add a verbose option."                    | `blocked`: asks which command, and what verbose means | Answer it; point out the vague prompt in the debrief    |
 | `speed`    | Tests in under 1 ms, Python startup included | `done`, but failed (it's impossible)            | Read its summary, reject it, `claude rm` it                 |
 | `refactor` | Work through 23 items in `TODO.md`         | still `working`                                   | Pin it and leave it, or stop it                             |
+
+Agents should never push a change. We don't want changes to be in the main tree or branches
+on the remote.
 
 Where an agent ends up depends on the model and on the Claude Code version, so run the whole
 exercise yourself before teaching it, and adjust the prompts in `clear-the-board.sh` if an agent
