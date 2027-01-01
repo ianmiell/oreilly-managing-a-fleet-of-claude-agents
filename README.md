@@ -15,7 +15,7 @@ coding agents, including Codex.
 
 | Segment | Topic                                   | Exercise                                     |
 |---------|-----------------------------------------|----------------------------------------------|
-| 1       | From one session to many                | Three agents, three worktrees, one merge     |
+| 1       | From one session to many                | [Three worktrees, one merge](exercises/three-worktrees/) |
 | 2       | Power use: driving the fleet at speed   | [Clear a board of six agents](exercises/clear-the-board/) |
 | 3       | Agents that run without you             |                                              |
 | 4       | Watching and coordinating the fleet     |                                              |
@@ -25,13 +25,15 @@ coding agents, including Codex.
 - [Claude Code](https://code.claude.com/docs), signed in. Tested with Claude Code 2.1.322.
 - git, and a local git setup that can create branches and worktrees
 - A terminal
-- Python 3 and [jq](https://jqlang.org/), for the exercises (nothing to `pip install`)
+- Python 3, make and [jq](https://jqlang.org/), for the exercises (nothing to `pip install`)
 
 ## What's here
 
 ```
 exercises/
+  three-worktrees/          # segment 1: three agents, three worktrees, one merge
+    three-worktrees.sh      # builds the demo repo, checks your result, cleans up
   clear-the-board/          # segment 2: triage six background agents
     clear-the-board.sh      # builds the demo repo and starts the agents
-    demo-project/           # the small Python project the agents work on
+    demo-project/           # the small Python project the agents work on (both exercises)
 ```
